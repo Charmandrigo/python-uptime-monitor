@@ -8,7 +8,8 @@ from datetime import datetime
 # ==============================
 
 URLS_TO_MONITOR = [
-    "https://tribaldragon.art"
+    "https://tribaldragon.art",
+    "http://ec2-18-216-186-230.us-east-2.compute.amazonaws.com/"
 ]
 
 TIMEOUT_SECONDS = 10
